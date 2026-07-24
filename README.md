@@ -1,2 +1,2 @@
 #  DAGP-ReID
-Dual–Granularity Alignment based Federated Learning for Decentralized Aerial-Ground Person Re-Identification
+Dual–Granularity Alignment based Federated Learning for Aerial-Ground Person Re-Identification
